@@ -1,0 +1,22 @@
+# Penjaga kredensial - jangan pernah commit file ini
+*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.env
+.env
+.env.*
+*credential*
+*secret*
+*token*
+id_rsa*
+id_ed25519*
+google_compute_engine*
+.config/
+.ssh/
+*.log
+*.swp
+.DS_Store
